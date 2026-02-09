@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Bookmark Updater",
+  "version": "1.0",
+  "permissions": ["bookmarks", "tabs", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://kaisery.github.io/*"
+  ]
+}
+
